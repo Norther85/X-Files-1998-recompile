@@ -1,0 +1,19 @@
+# Never commit the game or anything made from it (see README).
+dvd/
+/xfiles-recomp/game/
+/xfiles-recomp/work/
+/xfiles-recomp/build*/
+/xfiles-recomp/src/recomp/gen/
+*.iso
+*.zip
+*.exe
+*.dll
+*.qts
+*.obj
+*.pdb
+*.bmp
+*.log
+*.reg
+.vs/
+.vscode/
+__pycache__/
